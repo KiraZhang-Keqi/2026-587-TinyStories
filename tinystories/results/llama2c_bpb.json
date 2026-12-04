@@ -1,0 +1,34 @@
+{
+  "stories260K": {
+    "n_params": 260032,
+    "vocab_size": 512,
+    "val_loss": 1.3109655895716272,
+    "tokens_per_byte": 0.48614130321684734,
+    "bits_per_byte": 0.9194504977600161,
+    "n_stories": 27630
+  },
+  "stories15M": {
+    "n_params": 15191712,
+    "vocab_size": 32000,
+    "val_loss": 1.039005746078548,
+    "tokens_per_byte": 0.26625904081783697,
+    "bits_per_byte": 0.3991138983377431,
+    "n_stories": 27630
+  },
+  "stories42M": {
+    "n_params": 41689600,
+    "vocab_size": 32000,
+    "val_loss": 0.8486655519545553,
+    "tokens_per_byte": 0.26625904081783697,
+    "bits_per_byte": 0.325998405787381,
+    "n_stories": 27630
+  },
+  "stories110M": {
+    "n_params": 109529856,
+    "vocab_size": 32000,
+    "val_loss": 0.7410208156715377,
+    "tokens_per_byte": 0.26625904081783697,
+    "bits_per_byte": 0.2846487688911423,
+    "n_stories": 27630
+  }
+}

@@ -1,0 +1,7 @@
+torch>=2.1
+numpy
+tokenizers
+matplotlib
+anthropic>=2.16
+pydantic
+sentencepiece
