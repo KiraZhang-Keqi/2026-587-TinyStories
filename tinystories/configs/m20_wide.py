@@ -5,5 +5,5 @@ time_budget_min = 30.0
 eval_interval_sec = 60.0
 out_dir = "out/m20_wide"
 n_layer, n_head, n_embd = 4, 9, 576
-batch_size, grad_accum = 128, 1
+batch_size, grad_accum = 32, 4
 learning_rate = 1e-3
