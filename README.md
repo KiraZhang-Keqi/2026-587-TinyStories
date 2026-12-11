@@ -368,7 +368,7 @@ python figs.py         # -> fig_loss.png, fig_forest.png, fig_boot.png
 
 `analysis.py` uses a fixed seed (`20261208`) and 10,000 resamples, so the numbers match the report exactly.
 
-
+```
 ### What each step produces
 
 | Experiment | Command | Main output |
