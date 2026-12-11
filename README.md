@@ -365,7 +365,6 @@ cp ../results_wd/loss_curves.png              loss_wd.png
 
 python analysis.py     # bootstrap means/CIs (iid and prompt-clustered), Claude vs. human agreement -> results.json
 python figs.py         # -> fig_loss.png, fig_forest.png, fig_boot.png
-```
 
 `analysis.py` uses a fixed seed (`20261208`) and 10,000 resamples, so the numbers match the report exactly.
 
