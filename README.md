@@ -369,14 +369,6 @@ python figs.py         # -> fig_loss.png, fig_forest.png, fig_boot.png
 
 `analysis.py` uses a fixed seed (`20261208`) and 10,000 resamples, so the numbers match the report exactly.
 
-### Step 11. Build the PDF report
-
-```bash
-cd report
-pdflatex report.tex && pdflatex report.tex     # twice, so references resolve
-```
-
-Needs a standard TeX Live install (geometry, lmodern, amsmath, booktabs, graphicx, caption, microtype, xcolor, hyperref, enumitem, titlesec). Overleaf also works: upload `report.tex` and the `.png` figures. The bits-per-byte CIs in the report come from step 6 (`bpb_bootstrap_vm_output.txt`).
 
 ### What each step produces
 
@@ -390,7 +382,6 @@ Needs a standard TeX Live install (geometry, lmodern, amsmath, booktabs, graphic
 | Human blind scores | `judge.py human` | `judge/summary_human.json` |
 | Wide vs. deep | `./run_wide_deep.sh` + step 9 | `out/m20_wide/`, `out/m20_deep/`, `results_wd/` |
 | Score statistics + figures | `analysis.py`, `figs.py` | `report/results.json`, `report/fig_*.png` |
-| Report | `pdflatex report.tex` | `report/report.pdf` |
 
 Once the checkpoints exist, you can run the live demo, see [Demo 2](#demo-2-live-demo-real-time-generation).
 
